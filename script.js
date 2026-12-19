@@ -125,6 +125,8 @@ function kosarFrissites() {
         kosarOsszegSor.classList.add('rejtett');
         uritGomb.classList.add('rejtett');
         rendelesInditasGomb.classList.add('rejtett');
+        rendelesUrlap.classList.add('rejtett');
+        rendelesUrlap.reset();
         kosarFolytatasGomb.classList.remove('rejtett');
         return;
     }
