@@ -1,0 +1,676 @@
+:root {
+    --hatter: #faf7f2;
+    --kartya-hatter: #ffffff;
+    --zold-fo: #3d5a45;
+    --zold-sotet: #2b4231;
+    --barna-hangsuly: #8c6239;
+    --szoveg: #2d2d2d;
+    --keret: #e6dfd3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--hatter);
+    color: var(--szoveg);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--kartya-hatter);
+    border-bottom: 1px solid var(--keret);
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--zold-fo);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.logo-ikon {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--szoveg);
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--zold-fo);
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 70px 0;
+}
+
+h2 {
+    font-size: 28px;
+    color: var(--zold-fo);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#fooldal {
+    text-align: center;
+    padding: 100px 20px;
+    margin-top: 30px;
+    background-color: #efe9de;
+    border-radius: 16px;
+}
+
+#fooldal h1 {
+    font-size: 36px;
+    color: var(--zold-sotet);
+    margin-bottom: 16px;
+    line-height: 1.25;
+}
+
+#fooldal p {
+    max-width: 650px;
+    margin: 0 auto 30px auto;
+    font-size: 17px;
+    color: #4a4a4a;
+}
+
+#fooldal a {
+    display: inline-block;
+    background-color: var(--zold-fo);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#fooldal a:hover {
+    background-color: var(--zold-sotet);
+    transform: translateY(-2px);
+}
+
+#rolunk p {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 16px;
+}
+
+.termek-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    margin-top: 35px;
+}
+
+.termek {
+    background-color: var(--kartya-hatter);
+    border: 1px solid var(--keret);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.termek:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(45, 45, 45, 0.08);
+}
+
+.termek img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.termek h3 {
+    font-size: 18px;
+    color: var(--zold-sotet);
+    margin-bottom: 8px;
+}
+
+.termek p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.termek p strong {
+    font-size: 17px;
+    color: var(--barna-hangsuly);
+}
+
+.termek-muvelet {
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.kartya-mennyiseg {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--keret);
+    border-radius: 8px;
+    overflow: hidden;
+    height: 44px;
+}
+
+.db-gomb {
+    background-color: var(--hatter);
+    color: var(--zold-sotet);
+    border: none;
+    width: 32px;
+    height: 100%;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.db-gomb:hover {
+    background-color: #e6dfd3;
+}
+
+.db-ertek {
+    width: 36px;
+    height: 100%;
+    text-align: center;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--szoveg);
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+.db-ertek::-webkit-outer-spin-button,
+.db-ertek::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.termek .kosarba-gomb {
+    flex: 1;
+    height: 44px;
+    background-color: var(--zold-fo);
+    color: #ffffff;
+    border: none;
+    padding: 0 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.termek .kosarba-gomb:hover {
+    background-color: var(--zold-sotet);
+}
+
+#kapcsolat {
+    background-color: var(--kartya-hatter);
+    border: 1px solid var(--keret);
+    border-radius: 16px;
+    padding: 50px 30px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+#kapcsolat p {
+    max-width: 650px;
+    margin: 0 auto 25px auto;
+    font-size: 16px;
+    color: #555;
+}
+
+#kapcsolat ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    padding: 0;
+}
+
+#kapcsolat li {
+    font-size: 15px;
+    color: var(--szoveg);
+}
+
+#kapcsolat li strong {
+    color: var(--zold-sotet);
+}
+
+#kapcsolat a {
+    color: var(--zold-fo);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#kapcsolat a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: var(--zold-sotet);
+    color: #efe9de;
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 14px;
+}
+
+.rejtett {
+    display: none !important;
+}
+
+.kosar-ablak {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.kosar-tartalom {
+    background-color: var(--kartya-hatter);
+    border-radius: 14px;
+    width: 100%;
+    max-width: 450px;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.kosar-fejlec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--keret);
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+}
+
+.kosar-fejlec h2 {
+    margin: 0;
+    font-size: 22px;
+    color: var(--zold-fo);
+}
+
+.bezar-gomb {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--szoveg);
+    cursor: pointer;
+    line-height: 1;
+}
+
+#kosar-lista {
+    list-style: none;
+    max-height: 250px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+#kosar-lista li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--keret);
+    font-size: 15px;
+}
+
+.kosar-sor-bal {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 55%;
+}
+
+.kosar-sor-jobb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.mennyiseg-vezerlo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.mennyiseg-gomb {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    border: 1px solid var(--keret);
+    background-color: var(--hatter);
+    color: var(--zold-sotet);
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mennyiseg-gomb:hover {
+    background-color: #e6dfd3;
+}
+
+.torol-gomb {
+    background: none;
+    border: none;
+    color: #b91c1c;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 0 4px;
+    line-height: 1;
+}
+
+.torol-gomb:hover {
+    color: #7f1d1d;
+}
+
+.kosar-osszeg {
+    text-align: right;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: var(--zold-sotet);
+}
+
+.kosar-gombok {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.kosar-gombok button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.urit-gomb {
+    background-color: #f3e8e8;
+    color: #9b2c2c;
+}
+
+.urit-gomb:hover {
+    background-color: #e6d1d1;
+}
+
+.bezar-szoveg-gomb {
+    background-color: var(--zold-fo);
+    color: #ffffff;
+}
+
+.bezar-szoveg-gomb:hover {
+    background-color: var(--zold-sotet);
+}
+
+.rendeles-urlap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding-top: 15px;
+    border-top: 1px solid var(--keret);
+}
+
+.rendeles-urlap input {
+    padding: 10px 12px;
+    border: 1px solid var(--keret);
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.rendeles-urlap input:focus {
+    outline: none;
+    border-color: var(--zold-fo);
+}
+
+.kuldes-gomb {
+    background-color: var(--barna-hangsuly);
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.kuldes-gomb:hover {
+    opacity: 0.9;
+}
+
+#rendeles-visszajelzes {
+    text-align: center;
+    padding: 12px;
+    background-color: #e6f4ea;
+    color: var(--zold-sotet);
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.menu-gomb {
+    display: none;
+    background: none;
+    border: 1px solid var(--keret);
+    border-radius: 8px;
+    color: var(--zold-fo);
+    font-size: 22px;
+    padding: 4px 12px;
+    cursor: pointer;
+    line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+   header {
+        padding: 12px 16px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-gomb {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        order: 3;
+        border-top: 1px solid var(--keret);
+        padding-top: 12px;
+        margin-top: 4px;
+    }
+
+    nav.nyitva {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        font-size: 15px;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+
+    #fooldal {
+        padding: 50px 18px;
+        margin-top: 16px;
+    }
+
+    #fooldal h1 {
+        font-size: 26px;
+    }
+
+    #fooldal p {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .termek-lista {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #kapcsolat {
+        padding: 35px 18px;
+    }
+
+    #kapcsolat ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .kosar-ablak {
+        padding: 12px;
+        align-items: flex-start;
+    }
+
+    .kosar-tartalom {
+        padding: 18px;
+        max-height: 92vh;
+        overflow-y: auto;
+        margin: auto 0;
+    }
+
+    #kosar-lista li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .kosar-sor-bal {
+        max-width: 100%;
+    }
+
+    .kosar-sor-jobb {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .rendeles-urlap input,
+    .db-ertek {
+        font-size: 16px;
+    }
+
+    .kosar-gombok {
+        flex-direction: column;
+    }
+
+    .kosar-gombok button {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+.lebegos-kosar {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--zold-fo);
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 18px;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.lebegos-kosar:hover {
+    background-color: var(--zold-sotet);
+    transform: translateY(-2px);
+}
+
+.lebegos-kosar span {
+    background-color: var(--barna-hangsuly);
+    color: #ffffff;
+    font-size: 14px;
+    min-width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 6px;
+}
+
+@keyframes kosarPattanas {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.lebegos-kosar.pattan {
+    animation: kosarPattanas 0.35s ease;
+}
